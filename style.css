@@ -748,3 +748,59 @@ footer {
 .footer__copyright {
   color: white;
 }
+
+/*
+
+BACKGROUND ANIMATIONS
+
+*/
+
+.shape {
+  position: fixed;
+}
+
+.shape--0 {
+  top: 15vh;
+  left: 10vw;
+}
+
+.shape--1 {
+  top: 15vh;
+  left: 50vw;
+}
+
+.shape--2 {
+  top: 15vh;
+  left: 90vw;
+}
+
+.shape--3 {
+  visibility: hidden;
+  top: 50vh;
+  left: 5vw;
+}
+
+.shape--4 {
+  top: 50vh;
+  left: 50vw;
+}
+
+.shape--5 {
+  top: 50vh;
+  left: 90vw;
+}
+
+.shape--6 {
+  top: 85vh;
+  left: 10vw;
+}
+
+.shape--7 {
+  top: 85vh;
+  left: 50vw;
+}
+
+.shape--8 {
+  top: 85vh;
+  left: 90vw;
+}

@@ -1,7 +1,23 @@
 // Variables
 
+const scaleFactor = 1 / 20;
 let isModalOpen = false;
 let contrastToggle = false;
+
+// Background mouse animation
+function moveBackground(event) {
+  const shapes = document.querySelectorAll(".shape");
+  const x_pos = event.clientX * scaleFactor;
+  const y_pos = event.clientY * scaleFactor;
+  // console.log(x_pos + ", " + y_pos);
+
+  for (let i = 0; i < shapes.length; ++i) {
+    const isOdd = i % 2;
+    const invertOdd = isOdd ? -1 : 1;
+    shapes[i].style.transform =
+      `translate(${x_pos * invertOdd}px, ${y_pos * invertOdd}px) rotate(${((x_pos + y_pos) * invertOdd) / scaleFactor}deg)`;
+  }
+}
 
 // Dark or light mode.
 
